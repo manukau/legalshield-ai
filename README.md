@@ -1,5 +1,6 @@
 LegalShield AI 🛡️⚖️
 
+🔗 **Live Demo:** https://verifai-id.vercel.app/
 Automated Indonesian Contract Analysis Powered by AI
 LegalShield AI is an open-source legal-tech web application designed to analyze, review, and identify potential legal risks in contracts governed by Indonesian law (KUHPerdata and local statutory regulations). Built to bridge the regional gap in AI legal tooling, it enables Indonesian founders, freelancers, UMKM (SMEs), and legal practitioners to perform fast preliminary contract assessments in Bahasa Indonesia.
 
